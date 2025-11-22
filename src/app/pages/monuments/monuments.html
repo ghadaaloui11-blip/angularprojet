@@ -1,0 +1,210 @@
+<h1 class="text-center my-4">Accès Administrateur</h1>
+
+<form [formGroup]="changeForm" (ngSubmit)="onSubmit()" class="container">
+  <div class="admin-actions">
+    <!-- ADD MONUMENT -->
+    <div class="card mb-4 p-3 shadow-sm">
+      <h4>Ajouter un Monument</h4>
+      <div class="row g-3">
+        <div class="col-md-4">
+          <input type="text" class="form-control" placeholder="id" formControlName="id" />
+        </div>
+        <div class="col-md-4">
+          <input type="text" class="form-control" placeholder="nom" formControlName="nom" />
+        </div>
+        <div class="col-md-4">
+          <input type="text" class="form-control" placeholder="region" formControlName="region" />
+        </div>
+        <div class="col-md-4">
+          <input
+            type="text"
+            class="form-control"
+            placeholder="localisation"
+            formControlName="localisation"
+          />
+        </div>
+        <div class="col-md-4">
+          <input type="text" class="form-control" placeholder="style" formControlName="style" />
+        </div>
+        <div class="col-md-4">
+          <input type="text" class="form-control" placeholder="photo" formControlName="photo" />
+        </div>
+        <div class="col-md-4">
+          <input
+            type="text"
+            class="form-control"
+            placeholder="ouvert (true/false)"
+            formControlName="ouvert"
+          />
+        </div>
+        <div class="col-md-4">
+          <input
+            type="date"
+            class="form-control"
+            placeholder="dateConstruction"
+            formControlName="dateConstruction"
+          />
+        </div>
+        <div class="col-md-4">
+          <input
+            type="number"
+            class="form-control"
+            placeholder="prixVisite"
+            formControlName="prixVisite"
+          />
+        </div>
+        <div class="col-md-12">
+          <input
+            type="text"
+            class="form-control"
+            placeholder="description"
+            formControlName="description"
+          />
+        </div>
+      </div>
+      <button type="button" class="btn btn-primary mt-3" (click)="onAddMonument()">
+        Ajouter un monument
+      </button>
+    </div>
+
+    <!-- EDIT MONUMENT -->
+    <div class="card mb-4 p-3 shadow-sm">
+      <h4>Modifier un Monument</h4>
+      <div class="row g-3">
+        <div class="col-md-3">
+          <input
+            type="text"
+            class="form-control"
+            placeholder="id a modifier"
+            formControlName="idmodif"
+          />
+        </div>
+        <div class="col-md-3">
+          <input
+            type="text"
+            class="form-control"
+            placeholder="update nom"
+            formControlName="nomupdate"
+          />
+        </div>
+        <div class="col-md-3">
+          <input
+            type="text"
+            class="form-control"
+            placeholder="update region"
+            formControlName="regionupdate"
+          />
+        </div>
+        <div class="col-md-3">
+          <input
+            type="text"
+            class="form-control"
+            placeholder="update localisation"
+            formControlName="localisationupdate"
+          />
+        </div>
+        <div class="col-md-3">
+          <input
+            type="text"
+            class="form-control"
+            placeholder="update style"
+            formControlName="styleupdate"
+          />
+        </div>
+        <div class="col-md-3">
+          <input
+            type="text"
+            class="form-control"
+            placeholder="update photo"
+            formControlName="photoupdate"
+          />
+        </div>
+        <div class="col-md-3">
+          <input
+            type="text"
+            class="form-control"
+            placeholder="update ouvert"
+            formControlName="ouvertupdate"
+          />
+        </div>
+        <div class="col-md-3">
+          <input
+            type="date"
+            class="form-control"
+            placeholder="update dateConstruction"
+            formControlName="dateConstructionupdate"
+          />
+        </div>
+        <div class="col-md-3">
+          <input
+            type="number"
+            class="form-control"
+            placeholder="update prixVisite"
+            formControlName="prixVisiteupdate"
+          />
+        </div>
+        <div class="col-md-12">
+          <input
+            type="text"
+            class="form-control"
+            placeholder="update description"
+            formControlName="descriptionupdate"
+          />
+        </div>
+      </div>
+      <button type="button" class="btn btn-warning mt-3" (click)="onEditMonument()">
+        Modifier un monument
+      </button>
+    </div>
+
+    <!-- DELETE MONUMENT -->
+    <div class="card mb-4 p-3 shadow-sm">
+      <h4>Supprimer un Monument</h4>
+      <div class="row g-3">
+        <div class="col-md-3">
+          <input
+            type="text"
+            class="form-control"
+            placeholder="id a Supprimer"
+            formControlName="idsupp"
+          />
+        </div>
+      </div>
+      <button type="button" class="btn btn-danger mt-3" (click)="onDeleteMonument()">
+        Supprimer un monument
+      </button>
+    </div>
+
+    <!-- PASSWORD -->
+    <div class="card mb-4 p-3 shadow-sm">
+      <h4>Modifier mot de passe</h4>
+      <div class="row g-3">
+        <div class="col-md-6">
+          <input
+            type="text"
+            class="form-control"
+            placeholder="motDePasse ancien"
+            formControlName="mdp"
+          />
+        </div>
+        <div class="col-md-6">
+          <input
+            type="text"
+            class="form-control"
+            placeholder="motDePasse nouveau"
+            formControlName="newmdp"
+          />
+        </div>
+      </div>
+      <button type="button" class="btn btn-secondary mt-3" (click)="onUpdatePassword()">
+        Modifier mot de passe
+      </button>
+    </div>
+
+    <div class="text-center mb-5">
+      <button class="btn btn-outline-dark" type="button" (click)="onDisconnect()">
+        Déconnexion
+      </button>
+    </div>
+  </div>
+</form>

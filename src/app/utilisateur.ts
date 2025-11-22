@@ -1,0 +1,8 @@
+export interface Utilisateur {
+    id: string;
+    nom: string;
+    email: string;
+    motDePasse: string;
+    role: 'admin' | 'visiteur';
+
+}

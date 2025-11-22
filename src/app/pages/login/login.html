@@ -1,0 +1,19 @@
+<div class="login-container">
+  <h2>Connexion Administrateur</h2>
+  <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+     <div>
+      <label>id :</label>
+      <input type="text" name="text" required formControlName="id" >
+    </div>
+    <div>
+      <label>Email :</label>
+      <input type="email" name="email" required formControlName="email" >
+    </div>
+    <div>
+      <label>Mot de passe :</label>
+      <input type="password"  name="password" required formControlName="motDePasse" >
+    </div>
+    <button type="submit">Se connecter</button>
+  </form>
+  
+</div>

@@ -1,0 +1,63 @@
+/* General page title */
+h1 {
+  font-weight: bold;
+  color: #0d6efd; /* Bootstrap primary blue */
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* Section headings */
+h4 {
+  color: #0d6efd;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+/* Cards */
+.admin-actions .card {
+  border-radius: 12px;
+  border: 1px solid #0d6efd; /* blue border */
+  box-shadow: 0 4px 8px rgba(13, 110, 253, 0.1);
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+/* Input fields */
+.admin-actions input.form-control {
+  border-radius: 8px;
+  border: 1px solid #0d6efd;
+  padding: 8px 12px;
+}
+
+/* Buttons */
+.admin-actions button {
+  min-width: 200px;
+  border-radius: 8px;
+  background-color: #0d6efd;
+  color: white;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+.admin-actions button:hover {
+  background-color: #0b5ed7; /* darker blue on hover */
+  cursor: pointer;
+}
+
+/* Disconnect button */
+.disconnect-btn {
+  background-color: #0d6efd;
+  color: white;
+  border-radius: 8px;
+  padding: 8px 20px;
+  font-weight: 600;
+}
+
+.disconnect-btn:hover {
+  background-color: #0b5ed7;
+}
+
+/* Spacing for rows */
+.admin-actions .row {
+  margin-bottom: 10px;
+}

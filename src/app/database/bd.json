@@ -1,0 +1,568 @@
+{
+  "monuments": [
+    {
+      "id": "m1",
+      "nom": "Amphithéâtre d'El Jem",
+      "region": "Mahdia",
+      "localisation": "El Jem",
+      "style": "Architecture romaine",
+      "photo": "public/amphitheatreElJam.jpg",
+      "ouvert": true,
+      "dateConstruction": "0238-01-01T00:00:00.000Z",
+      "prixVisite": 12,
+      "description": "Construit au IIIe siècle, cet amphithéâtre romain est l'un des plus grands au monde et un site classé au patrimoine mondial de l'UNESCO.",
+      "commentaires": [
+        {
+          "nom": "Fatma",
+          "message": "Lieu impressionnant, bien conservé.",
+          "date": "2025-04-20T14:00:00.000Z",
+          "note": 5
+        },
+        {
+          "nom": "Ali",
+          "message": "Belle visite, mais trop de monde en été.",
+          "date": "2025-06-15T10:30:00.000Z",
+          "note": 4
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "nom": "Bassins Aghlabides",
+      "region": "Kairouan",
+      "localisation": "Kairouan",
+      "style": "Architecture islamique aghlabide",
+      "photo": "public/alghabidBassin.jpg",
+      "ouvert": true,
+      "dateConstruction": "0860-01-01T00:00:00.000Z",
+      "prixVisite": 5,
+      "description": "Système hydraulique construit au IXe siècle par la dynastie des Aghlabides pour l'irrigation de Kairouan.",
+      "commentaires": [
+        {
+          "nom": "Fatma",
+          "message": "Lieu impressionnant, bien conservé.",
+          "date": "2025-04-20T14:00:00.000Z",
+          "note": 5
+        },
+        {
+          "nom": "Ali",
+          "message": "Belle visite, mais trop de monde en été.",
+          "date": "2025-06-15T10:30:00.000Z",
+          "note": 4
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "nom": "Dar Am Taïeb",
+      "region": "Tunis",
+      "localisation": "Médina de Tunis",
+      "style": "Architecture arabo-islamique",
+      "photo": "public/darAmTaib.jpg",
+      "ouvert": true,
+      "dateConstruction": "1750-01-01T00:00:00.000Z",
+      "prixVisite": 8,
+      "description": "Exemple typique d'une maison traditionnelle dans la médina de Tunis, reflet de l'architecture ottomane.",
+      "commentaires": [
+        {
+          "nom": "Fatma",
+          "message": "Lieu impressionnant, bien conservé.",
+          "date": "2025-04-20T14:00:00.000Z",
+          "note": 5
+        },
+        {
+          "nom": "Ali",
+          "message": "Belle visite, mais trop de monde en été.",
+          "date": "2025-06-15T10:30:00.000Z",
+          "note": 4
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "nom": "Synagogue de la Ghriba",
+      "region": "Médenine",
+      "localisation": "Djerba",
+      "style": "Architecture religieuse juive",
+      "photo": "public/el-ghriba-synagogue.webp",
+      "ouvert": true,
+      "dateConstruction": "0500-01-01T00:00:00.000Z",
+      "prixVisite": 10,
+      "description": "L'une des plus anciennes synagogues d'Afrique, site important du judaïsme tunisien.",
+      "commentaires": [
+        {
+          "nom": "Fatma",
+          "message": "Lieu impressionnant, bien conservé.",
+          "date": "2025-04-20T14:00:00.000Z",
+          "note": 5
+        },
+        {
+          "nom": "Ali",
+          "message": "Belle visite, mais trop de monde en été.",
+          "date": "2025-06-15T10:30:00.000Z",
+          "note": 4
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "nom": "Mosquée Fadhloun",
+      "region": "Médenine",
+      "localisation": "Djerba",
+      "style": "Architecture ibadite",
+      "photo": "public/fadhloun-mosque.jpg",
+      "ouvert": true,
+      "dateConstruction": "1400-01-01T00:00:00.000Z",
+      "prixVisite": 6,
+      "description": "Mosquée fortifiée typique de l'architecture ibadite sur l'île de Djerba.",
+      "commentaires": [
+        {
+          "nom": "Fatma",
+          "message": "Lieu impressionnant, bien conservé.",
+          "date": "2025-04-20T14:00:00.000Z",
+          "note": 5
+        },
+        {
+          "nom": "Ali",
+          "message": "Belle visite, mais trop de monde en été.",
+          "date": "2025-06-15T10:30:00.000Z",
+          "note": 4
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "nom": "Fort Espagnol",
+      "region": "Gabès",
+      "localisation": "Djerba - Houmt Souk",
+      "style": "Architecture militaire andalouse",
+      "photo": "public/fort-espagnol.webp",
+      "ouvert": true,
+      "dateConstruction": "1500-01-01T00:00:00.000Z",
+      "prixVisite": 7,
+      "description": "Forteresse construite par les Espagnols au XVIe siècle lors de leur présence en Tunisie.",
+      "commentaires": [
+        {
+          "nom": "Fatma",
+          "message": "Lieu impressionnant, bien conservé.",
+          "date": "2025-04-20T14:00:00.000Z",
+          "note": 5
+        },
+        {
+          "nom": "Ali",
+          "message": "Belle visite, mais trop de monde en été.",
+          "date": "2025-06-15T10:30:00.000Z",
+          "note": 4
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "nom": "Grande Mosquée de Kairouan",
+      "region": "Kairouan",
+      "localisation": "Kairouan",
+      "style": "Architecture aghlabide",
+      "photo": "public/greatMosqueKairouan.jpg",
+      "ouvert": true,
+      "dateConstruction": "0700-01-01T00:00:00.000Z",
+      "prixVisite": 10,
+      "description": "L'une des plus anciennes et importantes mosquées d'Afrique du Nord, fondée en 670.",
+      "commentaires": [
+        {
+          "nom": "Fatma",
+          "message": "Lieu impressionnant, bien conservé.",
+          "date": "2025-04-20T14:00:00.000Z",
+          "note": 5
+        },
+        {
+          "nom": "Ali",
+          "message": "Belle visite, mais trop de monde en été.",
+          "date": "2025-06-15T10:30:00.000Z",
+          "note": 4
+        }
+      ]
+    },
+    {
+      "id": "m8",
+      "nom": "Médersa Slimania",
+      "region": "Tunis",
+      "localisation": "Médina de Tunis",
+      "style": "Architecture hafside",
+      "photo": "public/medersaSlimania.jpg",
+      "ouvert": true,
+      "dateConstruction": "1754-01-01T00:00:00.000Z",
+      "prixVisite": 5,
+      "description": "Médersa construite sous le règne du sultan ottoman Slimane, dédiée à l'enseignement religieux.",
+      "commentaires": [
+        {
+          "nom": "Fatma",
+          "message": "Lieu impressionnant, bien conservé.",
+          "date": "2025-04-20T14:00:00.000Z",
+          "note": 5
+        },
+        {
+          "nom": "Ali",
+          "message": "Belle visite, mais trop de monde en été.",
+          "date": "2025-06-15T10:30:00.000Z",
+          "note": 4
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "nom": "Médina de Sousse",
+      "region": "Sousse",
+      "localisation": "Sousse",
+      "style": "Architecture islamique médiévale",
+      "photo": "public/medina-de-sousse.webp",
+      "ouvert": true,
+      "dateConstruction": "0900-01-01T00:00:00.000Z",
+      "prixVisite": 0,
+      "description": "Ville fortifiée médiévale inscrite au patrimoine mondial de l'UNESCO.",
+      "commentaires": [
+        {
+          "nom": "Fatma",
+          "message": "Lieu impressionnant, bien conservé.",
+          "date": "2025-04-20T14:00:00.000Z",
+          "note": 5
+        },
+        {
+          "nom": "Ali",
+          "message": "Belle visite, mais trop de monde en été.",
+          "date": "2025-06-15T10:30:00.000Z",
+          "note": 4
+        }
+      ]
+    },
+    {
+      "id": "m10",
+      "nom": "Médina de Tunis",
+      "region": "Tunis",
+      "localisation": "Tunis",
+      "style": "Architecture arabo-islamique",
+      "photo": "public/medinaDeTunis.webp",
+      "ouvert": true,
+      "dateConstruction": "0800-01-01T00:00:00.000Z",
+      "prixVisite": 0,
+      "description": "Ancien centre historique de Tunis, riche en architecture traditionnelle.",
+      "commentaires": [
+        {
+          "nom": "Fatma",
+          "message": "Lieu impressionnant, bien conservé.",
+          "date": "2025-04-20T14:00:00.000Z",
+          "note": 5
+        },
+        {
+          "nom": "Ali",
+          "message": "Belle visite, mais trop de monde en été.",
+          "date": "2025-06-15T10:30:00.000Z",
+          "note": 4
+        }
+      ]
+    },
+    {
+      "id": "m11",
+      "nom": "Mosquée Zitouna",
+      "region": "Tunis",
+      "localisation": "Médina de Tunis",
+      "style": "Architecture arabo-islamique",
+      "photo": "public/mosqueZitouna.webp",
+      "ouvert": true,
+      "dateConstruction": "0732-01-01T00:00:00.000Z",
+      "prixVisite": 6,
+      "description": "Centre spirituel fondé en 732, l’une des plus anciennes universités du monde.",
+      "commentaires": [
+        {
+          "nom": "Fatma",
+          "message": "Lieu impressionnant, bien conservé.",
+          "date": "2025-04-20T14:00:00.000Z",
+          "note": 5
+        },
+        {
+          "nom": "Ali",
+          "message": "Belle visite, mais trop de monde en été.",
+          "date": "2025-06-15T10:30:00.000Z",
+          "note": 4
+        }
+      ]
+    },
+    {
+      "id": "m12",
+      "nom": "Cité punique de Kerkouane",
+      "region": "Nabeul",
+      "localisation": "Kerkouane",
+      "style": "Architecture punique",
+      "photo": "public/punictownkerkouane.jpg",
+      "ouvert": true,
+      "dateConstruction": "0500-01-01T00:00:00.000Z",
+      "prixVisite": 9,
+      "description": "Ville punique bien conservée, classée au patrimoine mondial de l'UNESCO.",
+      "commentaires": [
+        {
+          "nom": "Fatma",
+          "message": "Lieu impressionnant, bien conservé.",
+          "date": "2025-04-20T14:00:00.000Z",
+          "note": 5
+        },
+        {
+          "nom": "Ali",
+          "message": "Belle visite, mais trop de monde en été.",
+          "date": "2025-06-15T10:30:00.000Z",
+          "note": 4
+        }
+      ]
+    },
+    {
+      "id": "m13",
+      "nom": "Ribat de Monastir",
+      "region": "Monastir",
+      "localisation": "Monastir",
+      "style": "Architecture aghlabide",
+      "photo": "public/ribat_monastir.jpg",
+      "ouvert": true,
+      "dateConstruction": "0796-01-01T00:00:00.000Z",
+      "prixVisite": 8,
+      "description": "Forteresse religieuse et militaire, construite à la fin du VIIIe siècle.",
+      "commentaires": [
+        {
+          "nom": "Fatma",
+          "message": "Lieu impressionnant, bien conservé.",
+          "date": "2025-04-20T14:00:00.000Z",
+          "note": 5
+        },
+        {
+          "nom": "Ali",
+          "message": "Belle visite, mais trop de monde en été.",
+          "date": "2025-06-15T10:30:00.000Z",
+          "note": 4
+        }
+      ]
+    },
+    {
+      "id": "m14",
+      "nom": "Site archéologique de Carthage",
+      "region": "Tunis",
+      "localisation": "Carthage",
+      "style": "Architecture punique et romaine",
+      "photo": "public/siteArcheologiqueCarthage.webp",
+      "ouvert": true,
+      "dateConstruction": "0800-01-01T00:00:00.000Z",
+      "prixVisite": 15,
+      "description": "Ancienne cité punique puis romaine, site archéologique majeur et classé UNESCO.",
+      "commentaires": [
+        {
+          "nom": "Fatma",
+          "message": "Lieu impressionnant, bien conservé.",
+          "date": "2025-04-20T14:00:00.000Z",
+          "note": 5
+        },
+        {
+          "nom": "Ali",
+          "message": "Belle visite, mais trop de monde en été.",
+          "date": "2025-06-15T10:30:00.000Z",
+          "note": 4
+        }
+      ]
+    },
+    {
+      "id": "m15",
+      "nom": "Tourbet El Bey",
+      "region": "Tunis",
+      "localisation": "Médina de Tunis",
+      "style": "Architecture ottomane",
+      "photo": "public/tourbet-el-bey.webp",
+      "ouvert": true,
+      "dateConstruction": "1756-01-01T00:00:00.000Z",
+      "prixVisite": 7,
+      "description": "Mausolée des beys de Tunis, exemple d'architecture ottomane du XVIIIe siècle.",
+      "commentaires": [
+        {
+          "nom": "Fatma",
+          "message": "Lieu impressionnant, bien conservé.",
+          "date": "2025-04-20T14:00:00.000Z",
+          "note": 5
+        },
+        {
+          "nom": "Ali",
+          "message": "Belle visite, mais trop de monde en été.",
+          "date": "2025-06-15T10:30:00.000Z",
+          "note": 4
+        }
+      ]
+    }
+    
+  ],
+  "stylesArchitecturaux": [
+    {
+      "id": "s1",
+      "nom": "Romain",
+      "origine": "Rome antique",
+      "caracteristiques": "Utilisation d'arches, colonnes, amphithéâtres, techniques avancées de béton."
+    },
+    {
+      "id": "s2",
+      "nom": "Arabo-Islamique",
+      "origine": "Culture arabo-musulmane",
+      "caracteristiques": "Arc en fer à cheval, mosaïques, calligraphie, cours intérieures."
+    }
+  ],
+  "localisations": [
+    {
+      "ville": "El Jem",
+      "latitude": 35.2981,
+      "longitude": 10.7066,
+      "id": "d5ac"
+    },
+    {
+      "ville": "Tunis",
+      "latitude": 36.8065,
+      "longitude": 10.1815,
+      "id": "cd3a"
+    }
+  ],
+  "utilisateurs": [
+    {
+      "id": "u1",
+      "nom": "Admin",
+      "email": "admin@architounes.tn",
+      "motDePasse": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": "u2",
+      "nom": "Visiteur",
+      "email": "visiteur@example.com",
+      "motDePasse": "visiteur123",
+      "role": "visiteur"
+    }
+  ],
+  "statistiques": {
+    "nombreMonuments": 15,
+    "stylesDistincts": 2,
+    "regionsDistinctes": 10,
+    "commentairesTotaux": 30
+  },
+  "photos": [
+    {
+      "id": "p1",
+      "url": "public/eljem-gallery1.jpg",
+      "description": "Vue large de l’amphithéâtre d’El Jem au coucher du soleil",
+      "dateAjout": "2025-03-10T12:00:00.000Z"
+    },
+    {
+      "id": "p2",
+      "url": "public/eljem-gallery2.jpg",
+      "description": "Intérieur de l’arène avec les gradins restaurés",
+      "dateAjout": "2025-03-11T09:45:00.000Z"
+    },
+    {
+      "id": "p3",
+      "url": "public/aghlabides-gallery1.jpg",
+      "description": "Panorama des Bassins Aghlabides vus du ciel",
+      "dateAjout": "2025-03-02T14:20:00.000Z"
+    },
+    {
+      "id": "p4",
+      "url": "public/aghlabides-gallery2.jpg",
+      "description": "Reflets du soleil sur l’eau du grand bassin",
+      "dateAjout": "2025-03-15T16:10:00.000Z"
+    },
+    {
+      "id": "p5",
+      "url": "public/dar-amtaieb-gallery1.jpg",
+      "description": "Patio intérieur traditionnel de Dar Am Taïeb",
+      "dateAjout": "2025-04-01T10:00:00.000Z"
+    },
+    {
+      "id": "p6",
+      "url": "public/ghriba-gallery1.jpg",
+      "description": "Façade de la Synagogue de la Ghriba",
+      "dateAjout": "2025-03-28T08:00:00.000Z"
+    },
+    {
+      "id": "p7",
+      "url": "public/kairouan-mosque-gallery1.jpg",
+      "description": "Vue aérienne de la Grande Mosquée de Kairouan",
+      "dateAjout": "2025-02-18T15:30:00.000Z"
+    },
+    {
+      "id": "p8",
+      "url": "public/carthage-gallery1.jpg",
+      "description": "Vues des thermes d’Antonin à Carthage",
+      "dateAjout": "2025-03-22T17:00:00.000Z"
+    }
+  ],
+  "meteo": [
+    {
+      "ville": "Tunis",
+      "temperature": 24,
+      "description": "Ensoleillé",
+      "icone": "sun",
+      "id": "0613"
+    },
+    {
+      "ville": "Sousse",
+      "temperature": 22,
+      "description": "Partiellement nuageux",
+      "icone": "cloud-sun",
+      "id": "7570"
+    },
+    {
+      "ville": "Kairouan",
+      "temperature": 28,
+      "description": "Chaud et sec",
+      "icone": "sun",
+      "id": "0570"
+    },
+    {
+      "ville": "Djerba",
+      "temperature": 25,
+      "description": "Ciel clair avec vent léger",
+      "icone": "wind",
+      "id": "409e"
+    },
+    {
+      "ville": "Gabès",
+      "temperature": 27,
+      "description": "Très ensoleillé",
+      "icone": "sun",
+      "id": "1884"
+    },
+    {
+      "ville": "Bizerte",
+      "temperature": 20,
+      "description": "Ciel couvert",
+      "icone": "cloud",
+      "id": "558f"
+    },
+    {
+      "ville": "Nabeul",
+      "temperature": 23,
+      "description": "Ciel dégagé",
+      "icone": "sun",
+      "id": "9c18"
+    }
+  ],
+  "evenements": [
+    {
+      "id": "ev1",
+      "titre": "Journée du Patrimoine",
+      "description": "Entrée gratuite dans plusieurs monuments.",
+      "date": "2025-05-18T00:00:00.000Z",
+      "lieu": "Tunis",
+      "photo": "public/event1.jpg"
+    }
+  ],
+  "admins": [
+    {
+      "id": "1",
+      "email": "ghadaaloui11@gmail.com",
+      "motDePasse": "ghadaaloui11"
+    },
+    {
+      "id": "2",
+      "email": "ghadadouda777@gmail.com",
+      "motDePasse": "ghadadouda777"
+    }
+  ]
+}

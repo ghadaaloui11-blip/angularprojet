@@ -1,0 +1,17 @@
+<section class="map-section">
+  <a routerLink="/home" class="btn"> Retourner au menu</a>
+  <p></p>
+  <div class="map-container">
+    @for (p of monuments; track $index) {
+    <div class="card-monument">
+      <img [src]="p.photo" alt="{{ p.nom }}" />
+      <div class="card-body">
+        <h3>{{ p.nom }}</h3>
+        <p><strong>Style :</strong> {{ p.style }}</p>
+        <p><strong>Région :</strong> {{ p.region }}</p>
+        <button type="button" (click)="onAfficher(p.id)">Voir détails</button>
+      </div>
+    </div>
+    }
+  </div>
+</section>

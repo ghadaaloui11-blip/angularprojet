@@ -1,0 +1,32 @@
+<section class="monument-detail">
+  <a routerLink="/home" class="btn">Retour au menu</a>
+
+  @if(monument) {
+  <div class="detail-card">
+    <img [src]="monument.photo" alt="{{ monument.nom }}" />
+    <h2>{{ monument.nom }}</h2>
+    <p><strong>Style :</strong> {{ monument.style }}</p>
+    <p><strong>Région :</strong> {{ monument.region }}</p>
+    <p><strong>Localisation :</strong> {{ monument.localisation }}</p>
+    <p><strong>Date de construction :</strong> {{ monument.dateConstruction }}</p>
+    <p><strong>Prix de visite :</strong> {{ monument.prixVisite }} DT</p>
+    <p>{{ monument.description }}</p>
+
+    <h3>Commentaires</h3>
+    @if(commentaires.length > 0) { @for(c of commentaires; track $index) {
+    <div class="comment">
+      <p>
+        <strong>{{ c.nom }}:</strong> {{ c.message }}
+      </p>
+      <p>Note: {{ c.note }} / 5</p>
+      <p>Date: {{ c.date }}</p>
+      <hr />
+    </div>
+    } } @else {
+    <p>Aucun commentaire pour ce monument.</p>
+    }
+  </div>
+  } @else {
+  <p>Monument introuvable.</p>
+  }
+</section>

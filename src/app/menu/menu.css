@@ -1,0 +1,74 @@
+/* Header container */
+.header {
+  width: 100%;
+  padding: 15px 40px;
+  background: linear-gradient(120deg, #4766f0, #9dc7c7);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 1px 4px 8px rgba(38, 6, 216, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  flex-wrap: wrap;
+}
+
+/* Logo */
+.logo {
+  font-size: 28px;
+  font-weight: 700;
+  color: white;
+  letter-spacing: 1px;
+}
+
+/* Menu links */
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: flex-end;
+  flex: 1;
+  padding-right: 50px; /* Add space after last link */
+}
+
+.menu a {
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 500;
+  color: white;
+  transition: 0.5s;
+}
+
+.menu a:hover {
+  color: rgb(25, 9, 248);
+  transform: translateY(-2px);
+}
+
+.active {
+  color: #0077ff;
+  border-bottom: 2px solid #0077ff;
+  padding-bottom: 3px;
+}
+
+/* Mobile / small screens */
+@media (max-width: 700px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 10px 20px;
+  }
+
+  .menu {
+    width: 100%;
+    justify-content: space-between; /* keep spacing even */
+    gap: 10px; /* smaller gap for small screens */
+    padding-right: 0;
+  }
+
+  .menu a {
+    font-size: 16px;
+    padding: 10px 5px; /* reduce padding so all links fit */
+  }
+}
