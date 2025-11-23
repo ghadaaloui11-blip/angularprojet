@@ -20,9 +20,9 @@ export class Login implements OnInit {
 
   ngOnInit(): void {
     this.loginForm = this.fb.group({
-      id:[''],
-      email: [''],
-      motDePasse: [''],
+      id:['',[Validators.required]],
+      email: ['',[Validators.required,Validators.email]],
+      motDePasse: ['',[Validators.required,Validators.minLength(4)]],
     });
   }
   onSubmit(){
