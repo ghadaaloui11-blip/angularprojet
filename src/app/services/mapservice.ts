@@ -18,6 +18,16 @@ export class Mapservice {
   public getMonument(): Observable<MonumentArchitectural[]> {
     return this.http.get<MonumentArchitectural[]>(API_URL);
   }
+  public getLocalisations(): Observable<any[]> {
+    return this.http.get<any[]>("http://localhost:3000/localisations");
+}
+public getStylesArchitecturaux(): Observable<{ id: string; nom: string; origine: string; caracteristiques: string }[]> {
+  return this.http.get<{ id: string; nom: string; origine: string; caracteristiques: string }[]>("http://localhost:3000/stylesArchitecturaux");
+}
+
+  
+  
+
 
  
   public addMonument(p: MonumentArchitectural): Observable<MonumentArchitectural> {
@@ -33,6 +43,8 @@ export class Mapservice {
   public deleteMonument(id: string): Observable<void> {
     return this.http.delete<void>(`${API_URL}/${id}`);
   }
+
+
            
 
 

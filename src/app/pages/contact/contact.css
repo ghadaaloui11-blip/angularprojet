@@ -1,0 +1,85 @@
+.contact-container {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  font-family: "Segoe UI", sans-serif;
+  text-align: center;
+}
+
+.contact-container h2 {
+  color: #4766f0;
+  margin-bottom: 10px;
+}
+
+.contact-container p {
+  color: #555555;
+  margin-bottom: 20px;
+  font-size: 15px;
+}
+
+.admin-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.admin-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.admin-card:hover {
+  transform: translateY(-5px);
+}
+
+.admin-info h3 {
+  color: #4766f0;
+  margin-bottom: 8px;
+}
+
+.admin-info p {
+  margin: 2px 0;
+  font-size: 14px;
+}
+
+.admin-avatar img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.contact-footer {
+  margin-top: 30px;
+  font-style: italic;
+  color: #777777;
+}
+.site-intro {
+  margin-bottom: 30px;
+  background: #f0f4ff;
+  padding: 20px 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.site-intro h2 {
+  color: #4766f0;
+  margin-bottom: 10px;
+}
+
+.site-intro p {
+  color: #555555;
+  font-size: 15px;
+  line-height: 1.6;
+  font-style: italic;
+}

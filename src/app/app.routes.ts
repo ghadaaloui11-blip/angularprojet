@@ -6,15 +6,21 @@ import { Home } from './pages/home/home';
 import { Map } from './pages/map/map';
 import { Monuments } from './pages/monuments/monuments';
 import { Reserver } from './pages/reserver/reserver';
-
 import { Error404 } from './pages/error404/error404';
 import { Login } from './pages/login/login';
 import { adminGuardGuard } from './services/admin-guard-guard';
+import { Filters } from './pages/filters/filters';
+
+
+
+
+
 
 
 
 export const routes: Routes = [
     { path: 'home', title:'home', component: Home },
+    { path:'filter',title:'filter', component:Filters},
     { path: 'login',title:'reallogin', component:Login  },
     { path: 'monuments', title:'monuments', component: Monuments, canActivate: [adminGuardGuard] },
     { path: 'contact', title: 'contact', component: Contact },

@@ -1,0 +1,63 @@
+<div class="filters-container">
+    <h2></h2>
+    <h2>Recherche et filtres</h2>
+
+    <form [formGroup]="filterForm" >
+            <!-- Recherche -->
+    <div class="filter-block">
+        <input type="text" id="searchInput" placeholder="Rechercher un monument..." formControlName="search">
+    </div>
+
+    <!-- Région -->
+    <div class="filter-block">
+        <h3>Région</h3>
+        <select id="regionFilter" formControlName="region" >
+            <option value="">Toutes les régions</option>
+            @for(l of localisations; track $index){
+                <option [value]="l.ville">{{ l.ville }}</option>
+            }
+        </select>
+    </div>
+
+    <!-- Style architectural -->
+    <div class="filter-block">
+        <h3>Style architectural</h3>
+        <select id="styleFilter" formControlName="style" >
+            <option value="">Tous les styles</option>
+            @for(s of stylesArchitecturaux; track $index){
+                <option [value]="s.nom"> {{s.nom}} </option>
+            }
+             
+            
+        </select>
+    </div>
+
+    <!-- Prix visite -->
+    <div class="filter-block">
+        <h3>Prix visite</h3>
+        <select id="priceFilter" formControlName="price">
+            <option value="">Tous les prix</option>
+            <option value="croissant">croissant</option>
+            <option value="décroissant">décroissant</option>
+
+        </select>
+    </div>
+    </form>
+    
+    
+
+</div>
+<h1>résultat filtres</h1>
+<div class="monuments-list">
+  @for(m of filteredMonuments; track $index){
+    <div class="monument-card">
+        <img [src]="m.photo" alt="{{ m.nom }}" class="monument-photo">
+      <h3>{{ m.nom }}</h3>
+      <p>Région: {{ m.region }}</p>
+      <p>Style: {{ m.style }}</p>
+      <p>Prix: {{ m.prixVisite }} DT</p>
+    </div>
+  }
+</div>
+
+

@@ -1,0 +1,102 @@
+/* Background général */
+:host {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  width: 100%;
+  background: linear-gradient(120deg, #4766f0, #9dc7c7);
+  padding: 30px 0;
+}
+
+/* Conteneur principal du filtre */
+.filters-container {
+  background: #ffffff;
+  padding: 25px 30px;
+  border-radius: 18px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  width: 380px;
+  font-family: "Segoe UI", sans-serif;
+  animation: fadeIn 0.6s ease;
+  margin-bottom: 40px; /* espace entre filtre et monuments */
+}
+
+/* Animation d'apparition */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Titres */
+.filters-container h2 {
+  font-size: 22px;
+  margin-bottom: 22px;
+  font-weight: 600;
+  color: rgb(118, 118, 222);
+  text-align: center;
+}
+
+.filters-container h3 {
+  font-size: 15px;
+  margin-bottom: 6px;
+  color: rgb(118, 118, 222);
+  font-weight: 500;
+}
+
+/* Inputs et selects */
+.filters-container input[type="text"],
+.filters-container select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d5d5d5;
+  border-radius: 10px;
+  font-size: 14px;
+  background: #fafafa;
+  outline: none;
+  transition: 0.25s;
+}
+
+.filters-container input[type="text"]:focus,
+.filters-container select:focus {
+  border-color: #4766f0;
+  background: #fff;
+  box-shadow: 0 0 4px rgba(71, 102, 240, 0.35);
+}
+
+/* Espacement entre les sections */
+.filter-block {
+  margin-bottom: 20px;
+}
+
+/* Conteneur des monuments */
+.monuments-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  width: 90%;
+  max-width: 1200px;
+}
+
+/* Carte d’un monument */
+.monument-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.monument-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Image du monument */
+.monument-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}

@@ -5,7 +5,7 @@
       "nom": "Amphithéâtre d'El Jem",
       "region": "Mahdia",
       "localisation": "El Jem",
-      "style": "Architecture romaine",
+      "style": "Romain",
       "photo": "public/amphitheatreElJam.jpg",
       "ouvert": true,
       "dateConstruction": "0238-01-01T00:00:00.000Z",
@@ -31,7 +31,7 @@
       "nom": "Bassins Aghlabides",
       "region": "Kairouan",
       "localisation": "Kairouan",
-      "style": "Architecture islamique aghlabide",
+      "style": "Aghlabide",
       "photo": "public/alghabidBassin.jpg",
       "ouvert": true,
       "dateConstruction": "0860-01-01T00:00:00.000Z",
@@ -57,7 +57,7 @@
       "nom": "Dar Am Taïeb",
       "region": "Tunis",
       "localisation": "Médina de Tunis",
-      "style": "Architecture arabo-islamique",
+      "style": "Arabo-Islamique",
       "photo": "public/darAmTaib.jpg",
       "ouvert": true,
       "dateConstruction": "1750-01-01T00:00:00.000Z",
@@ -83,7 +83,7 @@
       "nom": "Synagogue de la Ghriba",
       "region": "Médenine",
       "localisation": "Djerba",
-      "style": "Architecture religieuse juive",
+      "style": "Religieuse Juive",
       "photo": "public/el-ghriba-synagogue.webp",
       "ouvert": true,
       "dateConstruction": "0500-01-01T00:00:00.000Z",
@@ -109,7 +109,7 @@
       "nom": "Mosquée Fadhloun",
       "region": "Médenine",
       "localisation": "Djerba",
-      "style": "Architecture ibadite",
+      "style": "Ibadite",
       "photo": "public/fadhloun-mosque.jpg",
       "ouvert": true,
       "dateConstruction": "1400-01-01T00:00:00.000Z",
@@ -135,7 +135,7 @@
       "nom": "Fort Espagnol",
       "region": "Gabès",
       "localisation": "Djerba - Houmt Souk",
-      "style": "Architecture militaire andalouse",
+      "style": "Andalouse",
       "photo": "public/fort-espagnol.webp",
       "ouvert": true,
       "dateConstruction": "1500-01-01T00:00:00.000Z",
@@ -161,7 +161,7 @@
       "nom": "Grande Mosquée de Kairouan",
       "region": "Kairouan",
       "localisation": "Kairouan",
-      "style": "Architecture aghlabide",
+      "style": "Aghlabide",
       "photo": "public/greatMosqueKairouan.jpg",
       "ouvert": true,
       "dateConstruction": "0700-01-01T00:00:00.000Z",
@@ -187,7 +187,7 @@
       "nom": "Médersa Slimania",
       "region": "Tunis",
       "localisation": "Médina de Tunis",
-      "style": "Architecture hafside",
+      "style": "Hafside",
       "photo": "public/medersaSlimania.jpg",
       "ouvert": true,
       "dateConstruction": "1754-01-01T00:00:00.000Z",
@@ -213,7 +213,7 @@
       "nom": "Médina de Sousse",
       "region": "Sousse",
       "localisation": "Sousse",
-      "style": "Architecture islamique médiévale",
+      "style": "Arabo-Islamique",
       "photo": "public/medina-de-sousse.webp",
       "ouvert": true,
       "dateConstruction": "0900-01-01T00:00:00.000Z",
@@ -239,7 +239,7 @@
       "nom": "Médina de Tunis",
       "region": "Tunis",
       "localisation": "Tunis",
-      "style": "Architecture arabo-islamique",
+      "style": "Arabo-Islamique",
       "photo": "public/medinaDeTunis.webp",
       "ouvert": true,
       "dateConstruction": "0800-01-01T00:00:00.000Z",
@@ -265,7 +265,7 @@
       "nom": "Mosquée Zitouna",
       "region": "Tunis",
       "localisation": "Médina de Tunis",
-      "style": "Architecture arabo-islamique",
+      "style": "Arabo-Islamique",
       "photo": "public/mosqueZitouna.webp",
       "ouvert": true,
       "dateConstruction": "0732-01-01T00:00:00.000Z",
@@ -291,8 +291,8 @@
       "nom": "Cité punique de Kerkouane",
       "region": "Nabeul",
       "localisation": "Kerkouane",
-      "style": "Architecture punique",
-      "photo": "public/punictownkerkouane.jpg",
+      "style": "Punique",
+      "photo": "public/punicTownKerkuane.jpg",
       "ouvert": true,
       "dateConstruction": "0500-01-01T00:00:00.000Z",
       "prixVisite": 9,
@@ -317,7 +317,7 @@
       "nom": "Ribat de Monastir",
       "region": "Monastir",
       "localisation": "Monastir",
-      "style": "Architecture aghlabide",
+      "style": "Aghlabide",
       "photo": "public/ribat_monastir.jpg",
       "ouvert": true,
       "dateConstruction": "0796-01-01T00:00:00.000Z",
@@ -343,7 +343,7 @@
       "nom": "Site archéologique de Carthage",
       "region": "Tunis",
       "localisation": "Carthage",
-      "style": "Architecture punique et romaine",
+      "style": "Romain",
       "photo": "public/siteArcheologiqueCarthage.webp",
       "ouvert": true,
       "dateConstruction": "0800-01-01T00:00:00.000Z",
@@ -369,7 +369,7 @@
       "nom": "Tourbet El Bey",
       "region": "Tunis",
       "localisation": "Médina de Tunis",
-      "style": "Architecture ottomane",
+      "style": "Ottomane",
       "photo": "public/tourbet-el-bey.webp",
       "ouvert": true,
       "dateConstruction": "1756-01-01T00:00:00.000Z",
@@ -393,33 +393,81 @@
     
   ],
   "stylesArchitecturaux": [
-    {
-      "id": "s1",
-      "nom": "Romain",
-      "origine": "Rome antique",
-      "caracteristiques": "Utilisation d'arches, colonnes, amphithéâtres, techniques avancées de béton."
-    },
-    {
-      "id": "s2",
-      "nom": "Arabo-Islamique",
-      "origine": "Culture arabo-musulmane",
-      "caracteristiques": "Arc en fer à cheval, mosaïques, calligraphie, cours intérieures."
-    }
-  ],
+  {
+    "id": "s1",
+    "nom": "Romain",
+    "origine": "Rome antique",
+    "caracteristiques": "Utilisation d'arches, colonnes, amphithéâtres, techniques avancées de béton."
+  },
+  {
+    "id": "s2",
+    "nom": "Arabo-Islamique",
+    "origine": "Culture arabo-musulmane",
+    "caracteristiques": "Arc en fer à cheval, mosaïques, calligraphie, cours intérieures."
+  },
+  {
+    "id": "s3",
+    "nom": "Aghlabide",
+    "origine": "Dynastie Aghlabide",
+    "caracteristiques": "Murs épais, arcs en plein cintre, utilisation de briques et pierres locales."
+  },
+  {
+    "id": "s4",
+    "nom": "Andalouse",
+    "origine": "Al-Andalus",
+    "caracteristiques": "Décorations géométriques et florales, arches en fer à cheval, patios centraux."
+  },
+  {
+    "id": "s5",
+    "nom": "Ibadite",
+    "origine": "Communautés ibadites",
+    "caracteristiques": "Architecture simple et fonctionnelle, murs épais, influence locale."
+  },
+  {
+    "id": "s6",
+    "nom": "Punique",
+    "origine": "Civilisation punique",
+    "caracteristiques": "Murs massifs, tours et fortifications, influence méditerranéenne."
+  },
+  {
+    "id": "s7",
+    "nom": "Religieuse Juive",
+    "origine": "Culture juive",
+    "caracteristiques": "Synagogues avec espaces de prière orientés, décorations symboliques et artisanales."
+  },
+  {
+    "id": "s8",
+    "nom": "Ottomane",
+    "origine": "Empire ottoman",
+    "caracteristiques": "Minarets élancés, dômes multiples, cours intérieures et décorations riches."
+  }
+],
   "localisations": [
-    {
-      "ville": "El Jem",
-      "latitude": 35.2981,
-      "longitude": 10.7066,
-      "id": "d5ac"
-    },
-    {
-      "ville": "Tunis",
-      "latitude": 36.8065,
-      "longitude": 10.1815,
-      "id": "cd3a"
-    }
-  ],
+  { "ville": "Ariana", "latitude": 36.8665, "longitude": 10.1647, "id": "ar01" },
+  { "ville": "Béja", "latitude": 36.7333, "longitude": 9.1833, "id": "bj02" },
+  { "ville": "Ben Arous", "latitude": 36.7435, "longitude": 10.2316, "id": "ba03" },
+  { "ville": "Bizerte", "latitude": 37.2746, "longitude": 9.8739, "id": "bz04" },
+  { "ville": "Gabès", "latitude": 33.8815, "longitude": 10.0982, "id": "gb05" },
+  { "ville": "Gafsa", "latitude": 34.4250, "longitude": 8.7842, "id": "gf06" },
+  { "ville": "Jendouba", "latitude": 36.5011, "longitude": 8.7792, "id": "jd07" },
+  { "ville": "Kairouan", "latitude": 35.6781, "longitude": 10.0963, "id": "kr08" },
+  { "ville": "Kasserine", "latitude": 35.1676, "longitude": 8.8365, "id": "ks09" },
+  { "ville": "Kébili", "latitude": 33.7029, "longitude": 8.9690, "id": "kb10" },
+  { "ville": "Le Kef", "latitude": 36.1742, "longitude": 8.7049, "id": "kf11" },
+  { "ville": "Mahdia", "latitude": 35.5047, "longitude": 11.0622, "id": "md12" },
+  { "ville": "Manouba", "latitude": 36.8086, "longitude": 10.0972, "id": "mn13" },
+  { "ville": "Médenine", "latitude": 33.3399, "longitude": 10.4950, "id": "md14" },
+  { "ville": "Monastir", "latitude": 35.7770, "longitude": 10.8270, "id": "ms15" },
+  { "ville": "Nabeul", "latitude": 36.4551, "longitude": 10.7376, "id": "nb16" },
+  { "ville": "Sfax", "latitude": 34.7406, "longitude": 10.7603, "id": "sf17" },
+  { "ville": "Sidi Bouzid", "latitude": 35.0382, "longitude": 9.4840, "id": "sb18" },
+  { "ville": "Siliana", "latitude": 36.0833, "longitude": 9.3833, "id": "sl19" },
+  { "ville": "Sousse", "latitude": 35.8256, "longitude": 10.6360, "id": "ss20" },
+  { "ville": "Tataouine", "latitude": 32.9297, "longitude": 10.4518, "id": "tt21" },
+  { "ville": "Tozeur", "latitude": 33.9197, "longitude": 8.1335, "id": "tz22" },
+  { "ville": "Tunis", "latitude": 36.8065, "longitude": 10.1815, "id": "tn23" },
+  { "ville": "Zaghouan", "latitude": 36.4000, "longitude": 10.1420, "id": "zg24" }
+],
   "utilisateurs": [
     {
       "id": "u1",

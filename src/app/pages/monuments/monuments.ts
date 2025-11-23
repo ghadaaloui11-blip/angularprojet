@@ -19,7 +19,7 @@ export class Monuments implements OnInit {
 
   monuments: MonumentArchitectural[] = [];
   changeForm!: FormGroup;
-
+  showMonuments: boolean = false;
   ngOnInit(): void {
    
     this.service.getMonument().subscribe(data => {
@@ -28,6 +28,7 @@ export class Monuments implements OnInit {
 
    
     this.changeForm = this.fb.group({
+      search:[''],
       id: [''],
       nom: [''],
       region: [''],
@@ -60,6 +61,27 @@ export class Monuments implements OnInit {
       descriptionupdate: [''],
     });
   }
+  onViewMonuments() {
+  this.service.getMonument().subscribe(data => {
+    this.monuments = data;
+    this.showMonuments = true;
+  });
+}
+  onCloseMonuments(){
+    this.showMonuments = false;
+  }
+  filteredMonuments(): MonumentArchitectural[] {
+  const text = this.changeForm.get('search')?.value?.toLowerCase() || '';
+  if (!text) return this.monuments;
+
+  return this.monuments.filter(m =>
+    m.nom.toLowerCase().includes(text) ||
+    m.region.toLowerCase().includes(text) ||
+    m.style.toLowerCase().includes(text)
+  );
+}
+
+
 
   onSubmit() {
     console.log(this.changeForm.value);
