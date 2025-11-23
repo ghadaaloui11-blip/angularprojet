@@ -115,3 +115,21 @@ hr {
     transform: translateY(0);
   }
 }
+
+.heart-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 2rem;
+  color: rgb(214, 200, 213); 
+  padding: 0;
+}
+
+.heart-btn.favorited {
+  color: #ff69b4; 
+}
+
+.heart-btn i {
+  pointer-events: none;
+}
+

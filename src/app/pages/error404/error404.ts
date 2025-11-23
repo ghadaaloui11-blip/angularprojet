@@ -7,5 +7,10 @@ import { Component } from '@angular/core';
   styleUrl: './error404.css',
 })
 export class Error404 {
+  isError: boolean = true;
+
+  onChange() {
+    this.isError = !this.isError;
+  }
 
 }

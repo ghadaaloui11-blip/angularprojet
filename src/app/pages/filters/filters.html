@@ -3,12 +3,12 @@
     <h2>Recherche et filtres</h2>
 
     <form [formGroup]="filterForm" >
-            <!-- Recherche -->
+            
     <div class="filter-block">
         <input type="text" id="searchInput" placeholder="Rechercher un monument..." formControlName="search">
     </div>
 
-    <!-- Région -->
+    
     <div class="filter-block">
         <h3>Région</h3>
         <select id="regionFilter" formControlName="region" >
@@ -19,7 +19,7 @@
         </select>
     </div>
 
-    <!-- Style architectural -->
+    
     <div class="filter-block">
         <h3>Style architectural</h3>
         <select id="styleFilter" formControlName="style" >
@@ -32,7 +32,7 @@
         </select>
     </div>
 
-    <!-- Prix visite -->
+    
     <div class="filter-block">
         <h3>Prix visite</h3>
         <select id="priceFilter" formControlName="price">

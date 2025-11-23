@@ -1,1 +1,34 @@
-<p>reserver works!</p>
+<form [formGroup]="guideForm" (ngSubmit)="onSubmit()">
+  <div formArrayName="demandes">
+    @for(demande of demandesArray.controls; track $index){
+    <div [formGroupName]="$index" class="demande-card">
+      <label>Date:</label>
+      <input type="date" formControlName="date" />
+      @if(demande.get('date')?.invalid && demande.get('date')?.touched){
+      <div class="alert alert-danger">La date est obligatoire</div>
+      }
+
+      <label>Lieu:</label>
+      <input type="text" formControlName="lieu" />
+      @if(demande.get('lieu')?.invalid && demande.get('lieu')?.touched){
+      <div class="alert alert-danger">Le lieu est obligatoire</div>
+      }
+
+      <label>Email:</label>
+      <input type="email" formControlName="email" />
+      @if(demande.get('email')?.invalid && demande.get('email')?.touched){
+      <div class="alert alert-danger">
+        @if(demande.get('email')?.errors?.['required']) { L'email est obligatoire } @else { L'email
+        n'est pas valide }
+      </div>
+      } @if(demandesArray.length > 1){
+      <button type="button" (click)="removeDemande($index)">Supprimer</button>
+      }
+      <hr />
+    </div>
+    }
+  </div>
+
+  <button type="button" (click)="addDemande()">Ajouter une demande</button>
+  <button type="submit">Envoyer</button>
+</form>

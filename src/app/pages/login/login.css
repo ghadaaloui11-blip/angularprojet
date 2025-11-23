@@ -1,0 +1,75 @@
+
+.login-container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 30px 25px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #cce0ff, #99ccff);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  font-family: 'Arial', sans-serif;
+  color: #03396c;
+}
+
+
+.login-container h2 {
+  text-align: center;
+  color: #003366;
+  margin-bottom: 25px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+
+.login-container input[type='text'],
+.login-container input[type='email'],
+.login-container input[type='password'] {
+  width: 100%;
+  padding: 10px 12px;
+  margin: 6px 0 12px 0;
+  border-radius: 6px;
+  border: 1px solid #66a3ff;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+
+.login-container input:focus {
+  outline: none;
+  border-color: #004080;
+  box-shadow: 0 0 5px #66a3ff;
+}
+
+
+.login-container label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 4px;
+}
+
+
+.login-container button {
+  width: 100%;
+  padding: 10px;
+  background-color: #004080; 
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.login-container button:hover {
+  background-color: #0066cc;
+}
+
+
+.alert-danger {
+  background-color: #ffcccc; 
+  color: #990000;
+  padding: 8px;
+  border-radius: 5px;
+  margin-top: -8px;
+  margin-bottom: 12px;
+  font-size: 13px;
+}

@@ -1,19 +1,39 @@
 <div class="login-container">
   <h2>Connexion Administrateur</h2>
   <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
-     <div>
+    
+    <div>
       <label>id :</label>
-      <input type="text" name="text" required formControlName="id" >
+      <input type="text" name="text" formControlName="id" />
+      @if(loginForm.get('id')?.invalid && loginForm.get('id')?.touched){
+      <div class="alert alert-danger">L'identifiant est obligatoire</div>
+      }
     </div>
+
+    
     <div>
       <label>Email :</label>
-      <input type="email" name="email" required formControlName="email" >
+      <input type="email" name="email" formControlName="email" />
+      @if(loginForm.get('email')?.invalid && loginForm.get('email')?.touched){
+      <div class="alert alert-danger">
+        @if(loginForm.get('email')?.errors?.['required']){ L'email est obligatoire } @else { L'email
+        n'est pas valide }
+      </div>
+      }
     </div>
+
+   
     <div>
       <label>Mot de passe :</label>
-      <input type="password"  name="password" required formControlName="motDePasse" >
+      <input type="password" name="password" formControlName="motDePasse" />
+      @if(loginForm.get('motDePasse')?.invalid && loginForm.get('motDePasse')?.touched){
+      <div class="alert alert-danger">
+        @if(loginForm.get('motDePasse')?.errors?.['required']){ Le mot de passe est obligatoire }
+        @else { Le mot de passe doit contenir au moins 4 caractères }
+      </div>
+      }
     </div>
+
     <button type="submit">Se connecter</button>
   </form>
-  
 </div>

@@ -1,4 +1,4 @@
-/* Bouton menu */
+
 .btn {
   display: inline-block;
   text-decoration: none;
@@ -19,7 +19,6 @@
   box-shadow: 0 6px 15px rgba(0, 105, 157, 0.5);
 }
 
-/* Conteneur de cartes */
 .map-container {
   display: flex;
   flex-wrap: wrap;
@@ -28,7 +27,7 @@
   justify-content: center;
 }
 
-/* Carte monument */
+
 .card-monument {
   width: 400px;
   
@@ -49,7 +48,7 @@
 
 
 
-/* Texte */
+
 .card-body {
   padding: 15px;
   color: #013041;
@@ -62,7 +61,7 @@
   margin-bottom: 10px;
 }
 
-/* Style global */
+
 .map-section {
   padding: 20px;
   text-align: center;

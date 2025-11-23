@@ -1,25 +1,29 @@
+import { DatePipe } from '@angular/common';
 import { Component, inject, OnInit } from '@angular/core';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { Mapservice } from '../../services/mapservice';
 import { Commentaire, MonumentArchitectural } from '../../services/monument-architectural';
 import { Weather } from '../../services/weather';
+import { Favorite } from '../favorite';
 
 
 @Component({
   selector: 'app-detail',
-  imports: [RouterLink],
+  imports: [RouterLink,DatePipe],
   templateUrl: './detail.html',
   styleUrl: './detail.css',
 })
 export class Detail implements OnInit {
-  private readonly weather = inject(Weather);
-  private readonly mapService = inject(Mapservice);
-  private readonly router = inject(Router);
-  private readonly route = inject(ActivatedRoute);
+  private readonly weather:Weather= inject(Weather);
+  private readonly mapService:Mapservice = inject(Mapservice);
+  private readonly favservice:Favorite = inject(Favorite);
+  private readonly router:Router= inject(Router);
+  private readonly route:ActivatedRoute = inject(ActivatedRoute);
 
 
-  monument?: MonumentArchitectural;      // le monument sélectionné
-  commentaires: Commentaire[] = [];      // ses commentaires
+
+  monument?: MonumentArchitectural;      
+  commentaires: Commentaire[] = [];   
   weatherInfo:any =null;
   favoris: string[] = [];
 
@@ -28,12 +32,22 @@ export class Detail implements OnInit {
 
   if (id) {
     this.mapService.getMonument().subscribe((data: MonumentArchitectural[]) => {
-      this.monument = data.find(m => m.id === id);
-
+      
+     
+      let selected!: MonumentArchitectural ;
+  
+      for (let m of data) {
+        if (m.id === id) {
+          selected = m;
+          break;
+        }
+      }
+  
+      this.monument = selected;
+  
       if (this.monument) {
         this.commentaires = this.monument.commentaires;
-
-        // Vérifier que la région existe avant d'appeler l'API météo
+  
         if (this.monument.region) {
           this.weather.getWeather(this.monument.region).subscribe(
             meteo => {
@@ -46,17 +60,25 @@ export class Detail implements OnInit {
       }
     });
   }
+  
 }
 
 
   onAfficher(id: string) {
-    this.router.navigate(['/details', id]); // navigation vers la page de détail
+    this.router.navigate(['/details', id]); 
   }
-  toggleFavori(monumentId: string) {
-  if(this.favoris.includes(monumentId)) {
-    this.favoris = this.favoris.filter(id => id !== monumentId);
+ 
+
+
+  isFavorite = false;
+
+toggleFavorite(monument: MonumentArchitectural) {
+  this.isFavorite = !this.isFavorite;
+  if (this.isFavorite) {
+    this.favservice.addFavorite(monument);
   } else {
-    this.favoris.push(monumentId);
+    this.favservice.removeFavorite(monument.id);
   }
-  }
+}
+
 }

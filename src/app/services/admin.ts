@@ -1,6 +1,6 @@
 import { inject, Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
-import { Observable, of } from 'rxjs';
+import { map, Observable, of } from 'rxjs';
 import { Admin } from '../admin';
 
 const apiUrl = 'http://localhost:3000/admins'; 
@@ -22,31 +22,22 @@ export class AdminService {
   }
 
   
-  login(id:string,email: string, motDePasse: string): Observable<boolean> {
-    let reponse=true;
-    this.http.get<Admin[]>(apiUrl).subscribe(admins=>{
-      for(let p of admins){
-        if(p.id==id && p.email==email && p.motDePasse==motDePasse){
-          reponse=true;
-          break;
+  login(id: string, email: string, motDePasse: string): Observable<boolean> {
+    return this.http.get<Admin[]>(apiUrl).pipe(
+      map(admins => {
+        const found = admins.some(p => p.id === id && p.email === email && p.motDePasse === motDePasse);
+  
+        if (found) {
+          localStorage.setItem('state', 'connected');
+        } else {
+          localStorage.setItem('state', 'disconnected');
         }
-      }
-
-
-
-
-      if(reponse){
-        localStorage.setItem('state','connected');
-       
-      }else{
-        localStorage.setItem('state','disconnected');
-      }
-
-    });
-    return of (reponse);
-
-    
+  
+        return found;
+      })
+    );
   }
+  
 
 
   updatePassword(oldPassword: string, newPassword: string): Observable<Admin> {

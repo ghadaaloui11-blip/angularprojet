@@ -3,11 +3,13 @@ import { Router, RouterLink } from '@angular/router';
 import { Commentaire, MonumentArchitectural } from '../../services/monument-architectural';
 import { Photo } from '../../photo';
 import { Mapservice } from '../../services/mapservice';
+import { CapitalizePipe } from '../../capitalize-pipe';
+import { UpperCasePipe } from '@angular/common';
 
 
 @Component({
   selector: 'app-map',
-  imports: [RouterLink],
+  imports: [RouterLink,CapitalizePipe,UpperCasePipe],
   templateUrl: './map.html',
   styleUrl: './map.css',
 })

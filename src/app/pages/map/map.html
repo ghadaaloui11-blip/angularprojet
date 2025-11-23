@@ -7,9 +7,10 @@
     <div class="card-monument">
       <img [src]="p.photo" alt="{{ p.nom }}" />
       <div class="card-body">
-        <h3>{{ p.nom }}</h3>
-        <p><strong>Style :</strong> {{ p.style }}</p>
-        <p><strong>Région :</strong> {{ p.region }}</p>
+        <h3>{{ p.nom | uppercase }}</h3>
+
+        <p><strong>Style :</strong> {{ p.style | capitalize }}</p>
+        <p><strong>Région :</strong> {{ p.region | capitalize }}</p>
         <button type="button" (click)="onAfficher(p.id)">Voir détails</button>
       </div>
     </div>

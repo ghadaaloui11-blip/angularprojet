@@ -1,1 +1,21 @@
-<p>gallery works!</p>
+<section class="favorite-gallery">
+  <h2>Mes Monuments Favoris</h2>
+
+  @if(favorites.length > 0) {
+  <div class="gallery">
+    @for(f of favorites; track $index) {
+    <div class="card-monument">
+      <img [src]="f.photo" alt="{{ f.nom }}" />
+      <div class="card-body">
+        <h3>{{ f.nom }}</h3>
+        <p><strong>Style :</strong> {{ f.style }}</p>
+        <p><strong>Région :</strong> {{ f.region }}</p>
+        <a routerLink="/details/{{ f.id }}" class="btn">Voir détails</a>
+      </div>
+    </div>
+    }
+  </div>
+  } @else {
+  <p>Aucun monument favori pour le moment.</p>
+  }
+</section>

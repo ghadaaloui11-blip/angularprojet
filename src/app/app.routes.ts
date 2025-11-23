@@ -20,6 +20,8 @@ import { Filters } from './pages/filters/filters';
 
 export const routes: Routes = [
     { path: 'home', title:'home', component: Home },
+    { path: 'contact', title:'contact', component: Contact },
+
     { path:'filter',title:'filter', component:Filters},
     { path: 'login',title:'reallogin', component:Login  },
     { path: 'monuments', title:'monuments', component: Monuments, canActivate: [adminGuardGuard] },
@@ -28,6 +30,8 @@ export const routes: Routes = [
     { path: 'gallery', title: 'Galerie photo', component: Gallery },
     { path: 'reserver', title: 'reservation', component: Reserver },
     { path: 'details/:id', title: 'Détails Monument', component: Detail },
+    { path: 'details', title: 'Détails Monument', component: Detail },
+
     { path: '', redirectTo: 'home', pathMatch: 'full' },
     { path: 'admin/login', component: Login },
     { path: '**', title:'error',component:Error404 },

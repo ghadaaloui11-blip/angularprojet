@@ -1,4 +1,4 @@
-/* Background général */
+
 :host {
   display: flex;
   flex-direction: column;
@@ -9,7 +9,7 @@
   padding: 30px 0;
 }
 
-/* Conteneur principal du filtre */
+
 .filters-container {
   background: #ffffff;
   padding: 25px 30px;
@@ -18,16 +18,16 @@
   width: 380px;
   font-family: "Segoe UI", sans-serif;
   animation: fadeIn 0.6s ease;
-  margin-bottom: 40px; /* espace entre filtre et monuments */
+  margin-bottom: 40px; 
 }
 
-/* Animation d'apparition */
+
 @keyframes fadeIn {
   from { opacity: 0; transform: translateY(15px); }
   to { opacity: 1; transform: translateY(0); }
 }
 
-/* Titres */
+
 .filters-container h2 {
   font-size: 22px;
   margin-bottom: 22px;
@@ -43,7 +43,7 @@
   font-weight: 500;
 }
 
-/* Inputs et selects */
+
 .filters-container input[type="text"],
 .filters-container select {
   width: 100%;
@@ -63,12 +63,12 @@
   box-shadow: 0 0 4px rgba(71, 102, 240, 0.35);
 }
 
-/* Espacement entre les sections */
+
 .filter-block {
   margin-bottom: 20px;
 }
 
-/* Conteneur des monuments */
+
 .monuments-list {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -77,7 +77,6 @@
   max-width: 1200px;
 }
 
-/* Carte d’un monument */
 .monument-card {
   background: #fff;
   border-radius: 15px;
@@ -92,7 +91,7 @@
   box-shadow: 0 10px 25px rgba(0,0,0,0.2);
 }
 
-/* Image du monument */
+
 .monument-card img {
   width: 100%;
   height: 180px;

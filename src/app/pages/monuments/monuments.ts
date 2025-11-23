@@ -70,18 +70,7 @@ export class Monuments implements OnInit {
   onCloseMonuments(){
     this.showMonuments = false;
   }
-  filteredMonuments(): MonumentArchitectural[] {
-  const text = this.changeForm.get('search')?.value?.toLowerCase() || '';
-  if (!text) return this.monuments;
-
-  return this.monuments.filter(m =>
-    m.nom.toLowerCase().includes(text) ||
-    m.region.toLowerCase().includes(text) ||
-    m.style.toLowerCase().includes(text)
-  );
-}
-
-
+ 
 
   onSubmit() {
     console.log(this.changeForm.value);
@@ -209,8 +198,50 @@ export class Monuments implements OnInit {
       alert("Monument modifié !");
     });
   }
+
   
-    
+  searchedMonuments: MonumentArchitectural[] = []; 
+  searchMode: boolean = false;                     
+  
+  onSearch(): void {
+    const text = (this.changeForm.get('search')?.value || '').toLowerCase().trim();
+    this.searchedMonuments = [];
+  
+    if (!text) {
+      this.searchMode = false;
+      return;
+    }
+  
+    for (let i = 0; i < this.monuments.length; i++) {
+      const m = this.monuments[i];
+      const fields = [m.nom, m.region, m.style];
+  
+      for (let f = 0; f < fields.length; f++) {
+        const field = (fields[f] || '').toLowerCase();
+        let match = false;
+  
+        
+        for (let j = 0; j <= field.length - text.length; j++) {
+          let k = 0;
+          while (k < text.length && field[j + k] === text[k]) k++;
+          if (k === text.length) {
+            match = true;
+            break;
+          }
+        }
+  
+        if (match) {
+          this.searchedMonuments.push(m);
+          break;
+        }
+      }
+    }
+  
+    this.searchMode = true;
+  }
+  
+  
+   
   }
 
 

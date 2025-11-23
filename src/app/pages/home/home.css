@@ -104,4 +104,9 @@
 .admin-link:hover {
   color: #000;
 }
-
+footer {
+  padding: 50px 40px;
+  text-align: center;
+  color: #011313;
+  background: linear-gradient(120deg, #4766f0, #9dc7c7);
+}

@@ -1,46 +1,53 @@
 <div class="contact-container">
-
-  <!-- Section site émotionnelle -->
+  
   <div class="site-intro">
     <h2>Bienvenue sur ArchiTounes</h2>
     <p>
-      ArchiTounes est plus qu’un simple site sur le patrimoine tunisien. 
-      C’est un voyage au cœur de notre histoire, où chaque monument raconte une histoire, 
-      chaque pierre murmure le passé et chaque visite devient un souvenir inoubliable. 
-      Notre passion est de vous faire ressentir la beauté et l’âme de la Tunisie à travers son patrimoine.
+      ArchiTounes est plus qu’un simple site sur le patrimoine tunisien. C’est un voyage au cœur de
+      notre histoire, où chaque monument raconte une histoire, chaque pierre murmure le passé et
+      chaque visite devient un souvenir inoubliable. Notre passion est de vous faire ressentir la
+      beauté et l’âme de la Tunisie à travers son patrimoine.
     </p>
   </div>
 
-  <!-- Section contact des admins -->
+  
   <h2>Contactez-nous</h2>
   <p>Pour toute question ou information, nos administrateurs sont à votre disposition :</p>
 
   <div class="admin-cards">
-    <div class="admin-card">
+    
+    <div class="admin-card" (click)="selectAdmin(admins[0])">
       <div class="admin-info">
-        <h3>Ghada Aloui</h3>
-        <p>Email : <a href="mailto:ghadaaloui11@gmail.com">ghadaaloui11@gmail.com</a></p>
-        <p>Role : Administrateur</p>
+        <h3>{{ admins[0].nom }}</h3>
+        <p>
+          Email : <a href="mailto:{{ admins[0].email }}">{{ admins[0].email }}</a>
+        </p>
+        <p>Role : {{ admins[0].role }}</p>
       </div>
       <div class="admin-avatar">
-        <img src="assets/images/admin-placeholder.png" alt="Ghada Aloui">
+        <img [src]="admins[0].avatar" [alt]="admins[0].nom" />
       </div>
     </div>
 
-    <div class="admin-card">
+    
+    <div class="admin-card" (click)="selectAdmin(admins[1])">
       <div class="admin-info">
-        <h3>Ghada Douda</h3>
-        <p>Email : <a href="mailto:ghadadouda777@gmail.com">ghadadouda777@gmail.com</a></p>
-        <p>Role : Administrateur</p>
+        <h3>{{ admins[1].nom }}</h3>
+        <p>
+          Email : <a href="mailto:{{ admins[1].email }}">{{ admins[1].email }}</a>
+        </p>
+        <p>Role : {{ admins[1].role }}</p>
       </div>
       <div class="admin-avatar">
-        <img src="assets/images/admin-placeholder.png" alt="Ghada Douda">
+        <img [src]="admins[1].avatar" [alt]="admins[1].nom" />
       </div>
     </div>
   </div>
+
+  
+  <app-admin-details [admin]="selectedAdmin"></app-admin-details>
 
   <div class="contact-footer">
     <p>Notre site ArchiTounes vous souhaite une belle découverte du patrimoine tunisien !</p>
   </div>
-
 </div>

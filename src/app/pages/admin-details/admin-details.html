@@ -1,0 +1,17 @@
+<div class="admin-details">
+  <h3>Détails de l’administrateur sélectionné</h3>
+
+  @if(admin) {
+  <p><strong>Nom :</strong> {{ admin.nom }}</p>
+  <p>
+    <strong>Email :</strong>
+    <a href="mailto:{{ admin.email }}">{{ admin.email }}</a>
+  </p>
+  <p><strong>Rôle :</strong> {{ admin.role }}</p>
+  <div class="admin-avatar">
+    <img [src]="admin.avatar" [alt]="admin.nom" width="120" />
+  </div>
+  } @else {
+  <p>Aucun administrateur sélectionné</p>
+  }
+</div>
